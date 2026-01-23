@@ -20,6 +20,8 @@ AGL_APPS_INSTALL += " \
     window-management-client-grpc \
     camera-gstreamer \
     agl-shell-activator \
+    QGroundControl \ 
+    evtest-qt \
 "
 
 IMAGE_INSTALL += " \
